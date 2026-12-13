@@ -542,6 +542,8 @@ section {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 24px;
+  /* Small cards fill the space beside a featured (2-column) card */
+  grid-auto-flow: dense;
 }
 
 .project_card-featured {
@@ -607,6 +609,13 @@ section {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+}
+
+/* A store button that isn't live yet */
+.btn-soon {
+  opacity: 0.55;
+  cursor: default;
+  pointer-events: none;
 }
 
 .project_card h3 {
