@@ -4,7 +4,9 @@
     { "source": "/omafit", "destination": "https://omafitwaitlist.vercel.app/omafit" },
     { "source": "/omafit/:path*", "destination": "https://omafitwaitlist.vercel.app/omafit/:path*" },
     { "source": "/omavox", "destination": "https://talkpro-site-cu5g.vercel.app/omavox" },
-    { "source": "/omavox/:path*", "destination": "https://talkpro-site-cu5g.vercel.app/omavox/:path*" }
+    { "source": "/omavox/:path*", "destination": "https://talkpro-site-cu5g.vercel.app/omavox/:path*" },
+    { "source": "/omalock", "destination": "https://focus-lock-app-website.vercel.app/omalock" },
+    { "source": "/omalock/:path*", "destination": "https://focus-lock-app-website.vercel.app/omalock/:path*" }
   ],
   "redirects": [
     { "source": "/talkpro", "destination": "/omavox", "permanent": true },

@@ -20,4 +20,8 @@
     <loc>https://www.akanniola.com/omavox</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.akanniola.com/omalock</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
